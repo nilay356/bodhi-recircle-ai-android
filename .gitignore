@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Build output (any module)
+build/
+app/build/
+
+# Local-only copies / unrelated nested projects - NOT part of this repo
+/MyApplication - Copy/
+/MyApplication - Copy.rar
+/cheer-share-station-main/
+/.claude/
